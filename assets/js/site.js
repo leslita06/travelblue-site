@@ -147,4 +147,7 @@
   }
 
   var y=d.getElementById('year'); if(y) y.textContent=new Date().getFullYear();
+
+  /* bouton WhatsApp sur mobile : visible après le premier écran */
+  (function(){ var hero=d.querySelector('.hero, .phero'); function f(){ var lim=hero?hero.offsetHeight*0.6:300; d.body.classList.toggle('past-hero', window.scrollY>lim || !d.querySelector('.hero')); } window.addEventListener('scroll',f,{passive:true}); f(); })();
 })();
